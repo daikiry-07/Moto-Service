@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moto Service — журнал обслуживания</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="brand"><i aria-hidden="true">///</i> Moto Service</div>
+  </header>
+  <main>
+    <h1>Журнал обслуживания</h1>
+    <section class="meter">
+      <div>
+        <h2>Счётчик мотоцикла</h2>
+        <p>Обновляй показания после поездки</p>
+      </div>
+      <form id="meter"><label>Моточасы, мч<input name="current" type="number" min="0" step="0.1"
+            required></label><button>Обновить</button></form>
+    </section>
+    <div class="columns">
+      <section>
+        <h2>Новая запись</h2>
+        <form id="entry">
+          <label>Тип работ<select name="type"></select>
+          </label>
+          <div class="pair"><label>Дата обслуживания<input name="date" type="date" required></label>
+            <label>Моточасы, мч<input name="hours" type="number" min="0" step="0.1" required></label>
+          </div>
+          <label>Напомнить через, мч<input name="interval" type="number" min="0.1" step="0.1"
+              placeholder="Необязательно"></label>
+          <label>Заметка<textarea name="note" rows="3" maxlength="500"
+              placeholder="Например, какое масло залито"></textarea></label>
+          <button>Добавить запись</button>
+        </form>
+      </section>
+      <div>
+        <section>
+          <h2>Напоминания</h2>
+          <div id="reminders"></div>
+        </section>
+        <section>
+          <h2>История работ</h2>
+          <label>Показать<select id="filter">
+              <option value="">Все типы работ</option>
+            </select>
+          </label>
+          <div id="history"></div>
+        </section>
+      </div>
+    </div>
+    <p role="status" id="message"></p>
+  </main>
+</body>
+
+</html>
