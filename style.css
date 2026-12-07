@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f5f3;
+  color: #222824;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+header {
+  background: #202622;
+  color: white;
+}
+
+.brand,
+main {
+  max-width: 1060px;
+  margin: auto;
+  padding: 18px 24px;
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+
+.brand i {
+  color: #c4eb65;
+  font-weight: 1000;
+  margin-right: 8px;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  line-height: 1.1;
+  letter-spacing: -.045em;
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 1.28rem;
+}
+
+section {
+  background: white;
+  border: 1px solid #d7dbd5;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+.meter {
+  background: #e6efcf;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.meter h2,
+p {
+  margin: 0;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 16px;
+  align-items: start;
+}
+
+form,
+label {
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  gap: 4px;
+  font-size: .9rem;
+  font-weight: 600;
+}
+
+#meter,
+.pair {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+}
+
+.pair label {
+  flex: 1;
+  min-width: 0;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+input,
+select,
+textarea {
+  min-width: 0;
+  width: 100%;
+  border: 1px solid #aab2aa;
+  background: white;
+  color: inherit;
+}
+
+button {
+  background: #263326;
+  color: white;
+  border: 0;
+  cursor: pointer;
+  font-weight: 650;
+}
+
+button:hover {
+  background: #415639;
+}
+
+article,
+.reminder {
+  margin-top: 14px;
+  border-top: 1px solid #ddd;
+  padding-top: 12px;
+  overflow-wrap: anywhere;
+}
+
+article button {
+  background: transparent;
+  color: #844433;
+  padding: 6px 0;
+}
+
+article button:hover {
+  background: #fff2ef;
+}
+
+.empty {
+  color: #525b54;
+  margin-top: 12px;
+}
+
+.due {
+  color: #9a391c;
+  font-weight: 700;
+}
+
+@media(max-width: 740px) {
+  .columns {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .meter {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .brand,
+  main {
+    padding-inline: 16px;
+  }
+
+  section {
+    padding: 18px;
+  }
+}
